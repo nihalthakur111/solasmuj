@@ -1,1 +1,0 @@
-(function(){var t=document.getElementById("ttrack"),p=document.getElementById("tprev"),n=document.getElementById("tnext");if(!t||!p||!n)return;function by(d){t.scrollBy({left:d*300,behavior:"smooth"})}p.addEventListener("click",function(){by(-1)});n.addEventListener("click",function(){by(1)})})();
